@@ -1,5 +1,4 @@
-import React from 'react';
-import { ArrowUpRight, Mail, Github, Linkedin, Terminal, ShieldCheck, Layers } from 'lucide-react';
+import { ArrowUpRight, Mail, Terminal, ShieldCheck, Layers } from 'lucide-react';
 
 const STACK = [
   {
@@ -56,7 +55,6 @@ export function App() {
       </header>
 
       <main className="max-w-3xl mx-auto px-6 py-10 space-y-20">
-        {/* Hero Section with Studio-Blended Portrait */}
         <section className="space-y-8">
           <div className="flex flex-col-reverse sm:flex-row sm:items-center justify-between gap-8">
             <div className="space-y-4">
@@ -71,12 +69,11 @@ export function App() {
                   Saint Chungu Chiungu
                 </h1>
                 <p className="text-base sm:text-lg font-medium text-zinc-600 pt-1">
-                  Full-Stack Software Engineer · IT Operations & Security
+                  Full-Stack Software Engineer · IT Operations &amp; Security
                 </p>
               </div>
             </div>
 
-            {/* Studio Portrait Framed to Match Cool Grey & White Palette */}
             <div className="shrink-0">
               <div className="h-28 w-28 sm:h-36 sm:w-36 rounded-2xl overflow-hidden bg-zinc-200 ring-1 ring-zinc-300/90 shadow-sm">
                 <img
@@ -101,7 +98,6 @@ export function App() {
               stays readable, auditable, and resilient under real-world pressure.
             </p>
           </div>
-
           <div className="flex flex-wrap items-center gap-3 pt-1">
             <a
               href="https://vercel.app"
@@ -118,7 +114,7 @@ export function App() {
               rel="noreferrer"
               className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-white border border-zinc-200 hover:border-zinc-400 text-zinc-800 text-xs font-semibold transition-colors"
             >
-              <Github className="h-3.5 w-3.5" />
+              <span className="font-mono text-[11px] font-bold">GH</span>
               GitHub
             </a>
             <a
@@ -131,7 +127,6 @@ export function App() {
           </div>
         </section>
 
-        {/* Featured Work */}
         <section id="work" className="space-y-6">
           <div className="flex items-center justify-between border-b border-zinc-200 pb-3">
             <h2 className="text-xs font-bold uppercase tracking-wider text-zinc-500">
@@ -185,7 +180,6 @@ export function App() {
           </div>
         </section>
 
-        {/* Technical Stack */}
         <section id="stack" className="space-y-6">
           <div className="border-b border-zinc-200 pb-3 flex items-center gap-2">
             <Terminal className="h-4 w-4 text-zinc-500" />
@@ -207,28 +201,27 @@ export function App() {
           </div>
         </section>
 
-                {/* Footer */}
         <footer className="border-t border-zinc-200 pt-8 pb-12 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs text-zinc-500">
           <div className="flex items-center gap-2">
             <ShieldCheck className="h-4 w-4 text-emerald-600" />
-            <span>Saint Chungu Chiungu • Pretoria, South Africa</span>
+            <span>Saint Chungu Chiungu • Gauteng, South Africa</span>
           </div>
           <div className="flex items-center gap-4">
             <a
-              href="https://github.com/SaintChungu"
+              href="https://github.com"
               target="_blank"
               rel="noreferrer"
               className="hover:text-zinc-950 inline-flex items-center gap-1"
             >
-              <Github className="h-3.5 w-3.5" /> GitHub
+              <span className="font-mono text-[11px] font-bold">GH</span> GitHub
             </a>
             <a
-              href="https://linkedin.com/in/saint-chiungu"
+              href="https://linkedin.com"
               target="_blank"
               rel="noreferrer"
               className="hover:text-zinc-950 inline-flex items-center gap-1"
             >
-              <Linkedin className="h-3.5 w-3.5" /> LinkedIn
+              <span className="font-mono text-[11px] font-bold">in</span> LinkedIn
             </a>
             <a href="mailto:saintchungujr01@gmail.com" className="hover:text-zinc-950">
               Email
