@@ -89,15 +89,10 @@ export function App() {
 
           <div className="space-y-4 text-[15px] sm:text-base text-zinc-600 leading-relaxed max-w-2xl">
             <p>
-              I&apos;m a software engineer based in Pretoria, South Africa, building reliable web
-              platforms, secure REST APIs, and SLA-driven operational systems. My background spans
-              hands-on IT support, project delivery, and cybersecurity—so I care deeply about how
-              software behaves in real organizations, not just in a local demo.
+              Full-Stack Software Engineer based in Pretoria, South Africa, building complete web applications from front-end interfaces to back-end systems and databases. With a background in software development, project delivery, and cybersecurity, I build business portals, customer dashboards, workflow automation tools, internal operations systems, and secure API integrations that keep daily operations running smoothly.
             </p>
             <p>
-              What I enjoy most is designing clean data models and access rules before writing code:
-              mapping permissions, enforcing validation at the boundary, and shipping software that
-              stays readable, auditable, and resilient under real-world pressure.
+              My approach centers on clean code structure, organizing data cleanly, and defining clear user permissions. Beyond building new features, I review existing codebases to manage updates, handle ongoing maintenance, and identify security vulnerabilities?delivering reliable, easy-to-maintain software built for real-world business pressure.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-3 pt-1">
