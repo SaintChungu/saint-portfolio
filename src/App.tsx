@@ -58,12 +58,12 @@ export function App() {
 
       <main className="max-w-3xl mx-auto px-6 py-10 space-y-20">
         <section className="space-y-8">
-          <div className="flex flex-col sm:flex-row-reverse sm:items-center justify-end gap-8 sm:gap-10">
-            <div className="space-y-4">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-200/70 border border-zinc-300/70 text-xs font-medium text-zinc-700">
                 <span className="h-1.5 w-1.5 rounded-full bg-emerald-600" />
                 Open to Software Engineering Roles • Gauteng / Remote
               </div>
+          <div className="flex flex-col sm:flex-row-reverse sm:items-center justify-end gap-8 sm:gap-10">
+            <div className="space-y-4">
 
               <div className="space-y-1.5">
                 <p className="text-sm font-medium text-zinc-500">Hi there 👋, I&apos;m</p>
