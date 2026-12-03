@@ -207,23 +207,37 @@ export function App() {
           </div>
         </section>
 
-        {/* Footer */}
+                {/* Footer */}
         <footer className="border-t border-zinc-200 pt-8 pb-12 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs text-zinc-500">
           <div className="flex items-center gap-2">
             <ShieldCheck className="h-4 w-4 text-emerald-600" />
             <span>Saint Chungu Chiungu • Pretoria, South Africa</span>
           </div>
           <div className="flex items-center gap-4">
-            <a href="github.com"
-               target="_blank"
-               rel="noreferrer"
-               className="hover:text-zinc-950 inline-flex items-center gap-1"
+            <a
+              href="https://github.com/SaintChungu"
+              target="_blank"
+              rel="noreferrer"
+              className="hover:text-zinc-950 inline-flex items-center gap-1"
             >
-          GitHub
-          LinkedIn
-          Email
-
-
-);
+              <Github className="h-3.5 w-3.5" /> GitHub
+            </a>
+            <a
+              href="https://linkedin.com/in/saint-chiungu"
+              target="_blank"
+              rel="noreferrer"
+              className="hover:text-zinc-950 inline-flex items-center gap-1"
+            >
+              <Linkedin className="h-3.5 w-3.5" /> LinkedIn
+            </a>
+            <a href="mailto:saintchungujr01@gmail.com" className="hover:text-zinc-950">
+              Email
+            </a>
+          </div>
+        </footer>
+      </main>
+    </div>
+  );
 }
+
 export default App;
