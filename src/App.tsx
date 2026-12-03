@@ -56,13 +56,13 @@ export function App() {
         </nav>
       </header>
 
-      <main className="max-w-3xl mx-auto px-6 py-10 space-y-20">
-        <section className="space-y-8">
+      <main className="max-w-3xl mx-auto px-6 py-6 space-y-14">
+        <section className="space-y-4">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-200/70 border border-zinc-300/70 text-xs font-medium text-zinc-700">
                 <span className="h-1.5 w-1.5 rounded-full bg-emerald-600" />
                 Open to Software Engineering Roles • Gauteng / Remote
               </div>
-          <div className="flex flex-col sm:flex-row-reverse sm:items-center justify-end gap-8 sm:gap-10">
+          <div className="flex flex-col sm:flex-row-reverse sm:items-center justify-end gap-5 sm:gap-7">
             <div className="space-y-4">
 
               <div className="space-y-1.5">
@@ -77,11 +77,11 @@ export function App() {
             </div>
 
             <div className="shrink-0">
-              <div className="relative h-52 w-44 sm:h-64 sm:w-56 overflow-visible">
+              <div className="relative h-44 w-36 sm:h-52 sm:w-44 rounded-3xl overflow-hidden bg-zinc-200/60 ring-1 ring-zinc-300/80 shadow-sm">
                 <img
                   src="/avatar.png"
                   alt="Saint Chungu Chiungu"
-                  className="h-full w-full object-contain object-bottom mix-blend-multiply drop-shadow-md [mask-image:linear-gradient(to_bottom,black_80%,transparent_100%)]"
+                  className="h-full w-full object-cover object-top"
                 />
               </div>
             </div>
