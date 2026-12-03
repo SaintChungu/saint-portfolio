@@ -97,7 +97,7 @@ export function App() {
           </div>
           <div className="flex flex-wrap items-center gap-3 pt-1">
             <a
-              href="https://vercel.app"
+              href="https://opsflow-platform-beige.vercel.app/"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 text-white text-xs font-semibold transition-colors"
