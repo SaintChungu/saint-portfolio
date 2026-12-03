@@ -1,4 +1,4 @@
-﻿import { ArrowUpRight, Terminal, ShieldCheck, Layers } from 'lucide-react';
+import { ArrowUpRight, Terminal, ShieldCheck, Layers } from 'lucide-react';
 
 const STACK = [
   {
@@ -93,7 +93,6 @@ export function App() {
       </header>
 
       <main className="max-w-4xl mx-auto px-6 py-10 space-y-20">
-        {/* Hero Section: Large Left Image with Transparent Effect */}
         <section className="space-y-8">
           <div className="flex flex-col sm:flex-row sm:items-center gap-8 sm:gap-10">
             <div className="shrink-0 mx-auto sm:mx-0 relative">
@@ -161,7 +160,7 @@ export function App() {
             </a>
 
             <a
-              href="https://github.com/SaintChungu"
+              href="https://github.com"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white border border-zinc-300 hover:bg-zinc-100 text-zinc-800 text-xs font-semibold transition-colors"
@@ -181,12 +180,12 @@ export function App() {
             </a>
 
             <a
-              href="mailto:saintchungujr01@gmail.com"          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white border border-[#EA4335]/30 hover:bg-[#EA4335]/10 text-zinc-800 text-xs font-semibold transition-colors"
->
-
+              href="mailto:saintchungujr01@gmail.com"
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white border border-[#EA4335]/30 hover:bg-[#EA4335]/10 text-zinc-800 text-xs font-semibold transition-colors"
+            >
+Use code with caution.
 saintchungujr01@gmail.com
 
-{/* Projects Section */}
 Selected Engineering Work
 
 More builds in progress
@@ -210,7 +209,6 @@ Live App
 {project.description}
 {project.stack}
 ))}
-{/* Stack Section */}
 What I Work With
 
 {STACK.map((group) => (
@@ -218,7 +216,6 @@ What I Work With
 {group.category}
 {group.items}
 ))}
-{/* Get In Touch Section with Scannable WhatsApp QR & Colored Socials */}
 Get In Touch
 
 Let's build something reliable together.
@@ -233,10 +230,6 @@ Email
 Saint Chiungu
 Scan with WhatsApp camera
 Message Directly
-
-
-{/* Footer */}
-
 
 
 Saint Chungu Chiungu • Gauteng, South Africa
