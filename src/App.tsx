@@ -131,7 +131,7 @@ export function App() {
 
         <section id="work" className="space-y-6">
           <div className="flex items-center justify-between border-b border-zinc-200 pb-3">
-            <h2 className="text-xs font-bold uppercase tracking-wider text-zinc-500">
+            <h2 className="text-sm font-bold uppercase tracking-wider text-zinc-900">
               Selected Engineering Work
             </h2>
             <span className="text-xs text-zinc-400">More builds in progress</span>
@@ -185,7 +185,7 @@ export function App() {
         <section id="stack" className="space-y-6">
           <div className="border-b border-zinc-200 pb-3 flex items-center gap-2">
             <Terminal className="h-4 w-4 text-zinc-500" />
-            <h2 className="text-xs font-bold uppercase tracking-wider text-zinc-500">
+            <h2 className="text-sm font-bold uppercase tracking-wider text-zinc-900">
               What I Work With
             </h2>
           </div>
@@ -204,7 +204,7 @@ export function App() {
         </section>
 
         <section id="contact" className="space-y-6">
-          <div className="border-b border-zinc-200 pb-3"><h2 className="text-xs font-bold uppercase tracking-wider text-zinc-500">Get In Touch</h2></div>
+          <div className="border-b border-zinc-200 pb-3"><h2 className="text-sm font-bold uppercase tracking-wider text-zinc-900">Get In Touch</h2></div>
           <div className="bg-white p-6 sm:p-8 rounded-2xl border border-zinc-200/90 flex flex-col md:flex-row items-center justify-between gap-8">
             <div className="space-y-3 max-w-md">
               <h3 className="text-xl font-bold text-zinc-950">Let us build something reliable together.</h3>
