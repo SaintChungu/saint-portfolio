@@ -1,31 +1,49 @@
-import { ArrowUpRight, Mail, Terminal, MessageCircle, Code2, Briefcase, ShieldCheck, Layers } from 'lucide-react';
+﻿import { ArrowUpRight, Mail, Terminal, MessageCircle, Code2, Briefcase, ShieldCheck, Layers } from 'lucide-react';
 
 const STACK = [
   {
     category: 'Languages & Frameworks',
-    items: 'TypeScript · JavaScript · Python · Kotlin · C++ · Node.js · Express 5 · NestJS · React · Vite · Tailwind CSS',
+    items: 'TypeScript • JavaScript • Python • Kotlin • C++ • Node.js • Express 5 • NestJS • React • Vite • Tailwind CSS • Three.js (WebGL)',
   },
   {
     category: 'APIs & Systems',
-    items: 'RESTful APIs · Role-Based Access Control (RBAC) · Zod Validation · Android Mobile · Multi-Portal SaaS Architecture',
+    items: 'RESTful APIs • Role-Based Access Control (RBAC) • Zod Validation • Android Mobile • Multi-Portal SaaS Architecture • Spatial 3D UI',
   },
   {
     category: 'Data & Storage',
-    items: 'PostgreSQL · MySQL · Prisma ORM · Supabase · Relational Schema Design · Immutable Audit Logging',
+    items: 'PostgreSQL • MySQL • Prisma ORM • Supabase • Relational Schema Design • Immutable Audit Logging',
   },
   {
     category: 'Security & Operations',
-    items: 'JWT Auth · bcryptjs · Helmet · OWASP Practices · Penetration Testing Fundamentals · Linux · Git · Render & Vercel',
+    items: 'JWT Auth • bcryptjs • Helmet • TLS/SSL & HTTP Header Auditing • POPIA & PCI-DSS Readiness • OWASP Practices • Linux • Git • Render & Vercel',
   },
 ];
 
 const PROJECTS = [
   {
     name: 'OpsFlow',
-    tag: 'Flagship Production SaaS',
+    tag: 'Enterprise Operations SaaS',
     description:
-      'Enterprise B2B operations, SLA task routing, and governance platform. Features role-tailored portals (Admin, Manager, Specialist), a 4-stage Kanban board with automatic overdue SLA detection, and a POPIA-aligned PostgreSQL audit ledger.',
-    stack: 'TypeScript · Node.js · Express 5 · Prisma · PostgreSQL · React · Tailwind CSS',
+      'Enterprise B2B operations, SLA task routing, and governance platform. Features role-tailored portals (Admin, Manager, Specialist), a 4-stage Kanban board with automatic overdue SLA detection, 1-click sandbox mode, and a POPIA-aligned PostgreSQL audit ledger.',
+    stack: 'TypeScript • Node.js • Express 5 • Prisma • PostgreSQL • React • Tailwind CSS',
+    liveUrl: 'https://vercel.app',
+    repoUrl: 'https://github.com',
+  },
+  {
+    name: 'SentinelOps',
+    tag: 'Cybersecurity & Compliance Platform',
+    description:
+      'Dual-lens revenue-risk security auditor, live TLS/SSL certificate and HTTP security header inspector, POPIA & PCI-DSS readiness engine, and stack-specific remediation patch generator with executive PDF/Markdown reporting.',
+    stack: 'TypeScript • React • Vite • Node.js • Express • TLS/Crypto Inspection • Security Auditing',
+    liveUrl: 'https://vercel.app',
+    repoUrl: 'https://github.com',
+  },
+  {
+    name: 'EISA Prep',
+    tag: '3D Spatial EdTech Platform',
+    description:
+      'Interactive 3D spatial exam preparation platform for Services SETA / QCTO SAQA 101869 NQF Level 5 Project Manager certification. Built with a real-time Three.js WebGL telemetry core, CSS3 3D perspective physics, 20 study modules, spaced-repetition drills, and Paper 1 & 2 mock exams.',
+    stack: 'HTML5 • CSS3 (preserve-3d) • Vanilla JavaScript • Three.js (WebGL) • Glassmorphic UI',
     liveUrl: 'https://vercel.app',
     repoUrl: 'https://github.com',
   },
@@ -58,20 +76,19 @@ export function App() {
 
       <main className="max-w-3xl mx-auto px-6 py-6 space-y-14">
         <section className="space-y-4">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-200/70 border border-zinc-300/70 text-xs font-medium text-zinc-700">
-                <span className="h-1.5 w-1.5 rounded-full bg-emerald-600" />
-                Open to Software Engineering Roles • Gauteng / Remote
-              </div>
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-200/70 border border-zinc-300/70 text-xs font-medium text-zinc-700">
+            <span className="h-1.5 w-1.5 rounded-full bg-emerald-600" />
+            Open to Software Engineering Roles • Gauteng / Remote
+          </div>
           <div className="flex flex-col sm:flex-row-reverse sm:items-center justify-end gap-5 sm:gap-7">
             <div className="space-y-4">
-
               <div className="space-y-1.5">
-                <p className="text-sm font-medium text-zinc-500">Hi there 👋, I&apos;m</p>
+                <p className="text-sm font-medium text-zinc-500">Hi there, I&apos;m</p>
                 <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-zinc-950">
                   Saint Chungu Chiungu
                 </h1>
                 <p className="text-base sm:text-lg font-medium text-zinc-600 pt-1">
-                  Full-Stack Software Engineer · IT Operations &amp; Security
+                  Full-Stack Software Engineer • IT Operations &amp; Security
                 </p>
               </div>
             </div>
@@ -89,20 +106,18 @@ export function App() {
 
           <div className="space-y-4 text-[15px] sm:text-base text-zinc-600 leading-relaxed max-w-2xl">
             <p>
-              Full-Stack Software Engineer based in Pretoria, South Africa, building complete web applications from front-end interfaces to back-end systems and databases. With a background in software development, project delivery, and cybersecurity, I build business portals, customer dashboards, workflow automation tools, internal operations systems, and secure API integrations that keep daily operations running smoothly.
+              Full-Stack Software Engineer based in Pretoria, South Africa, building complete web applications from front-end interfaces to back-end systems and databases. With a background in software development, project delivery, and cybersecurity, I build business portals, security auditing tools, workflow automation platforms, and interactive web applications that keep daily operations running smoothly.
             </p>
             <p>
-              My approach centers on clean code structure, organizing data cleanly, and defining clear user permissions. Beyond building new features, I review existing codebases to manage updates, handle ongoing maintenance, and identify security vulnerabilities?delivering reliable, easy-to-maintain software built for real-world business pressure.
+              My approach centers on clean code structure, organizing data cleanly, and defining clear user permissions. Beyond building new features, I review existing codebases to manage updates, handle ongoing maintenance, and identify security vulnerabilities—delivering reliable, easy-to-maintain software built for real-world business pressure.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-3 pt-1">
             <a
-              href="https://opsflow-platform-beige.vercel.app/"
-              target="_blank"
-              rel="noreferrer"
+              href="#work"
               className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 text-white text-xs font-semibold transition-colors"
             >
-              Launch Live Flagship App
+              Explore 3 Live Apps
               <ArrowUpRight className="h-3.5 w-3.5" />
             </a>
             <a
@@ -123,13 +138,12 @@ export function App() {
             </a>
           </div>
         </section>
-
         <section id="work" className="space-y-6">
           <div className="flex items-center justify-between border-b border-zinc-200 pb-3">
             <h2 className="text-sm font-bold uppercase tracking-wider text-zinc-900">
               Selected Engineering Work
             </h2>
-            <span className="text-xs text-zinc-400">More builds in progress</span>
+            <span className="text-xs text-zinc-500">3 Live Production Builds</span>
           </div>
 
           <div className="space-y-4">
@@ -139,7 +153,7 @@ export function App() {
                 className="bg-white p-6 rounded-2xl border border-zinc-200/90 hover:border-zinc-400 transition-colors space-y-4"
               >
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                  <div className="flex items-center gap-2.5">
+                  <div className="flex items-center gap-2.5 flex-wrap">
                     <div className="h-8 w-8 rounded-lg bg-zinc-100 text-zinc-800 flex items-center justify-center">
                       <Layers className="h-4 w-4" />
                     </div>
@@ -213,6 +227,7 @@ export function App() {
             </div>
           </div>
         </section>
+
         <footer className="border-t border-zinc-200 pt-8 pb-12 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs text-zinc-500">
           <div className="flex items-center gap-2">
             <ShieldCheck className="h-4 w-4 text-emerald-600" />
